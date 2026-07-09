@@ -59,7 +59,7 @@
 
 - 開発者: Yoshiki Yamanouchi
 - メール: epicra6@gmail.com
-- 
+  
 
 ---
 
